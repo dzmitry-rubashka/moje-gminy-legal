@@ -19,7 +19,7 @@ Schreib bei allen Fragen zu deinen Daten an diese Adresse.
 ## Welche Daten wir speichern
 
 - **Konto.** E-Mail-Adresse und Konto-ID. Das Passwort speichert der Anmeldedienst Google Firebase verschlüsselt, wir sehen es nicht. Wenn du dich mit Google anmeldest, erhält Firebase auch deinen Namen und einen Link zu deinem Foto. Die App verwendet beides nicht.
-- **Markierte Gemeinden.** Nummer der Gemeinde, Zeit der Markierung und Art: von Hand oder per GPS.
+- **Markierte Gemeinden.** Nummer der Gemeinde, Zeit der Markierung und Art: von Hand oder per GPS. Wenn du das Datum der Reise änderst oder eine Notiz schreibst, speichern wir auch das.
 - **Einstellungen.** Die gewählte Farbe der App. Sprache, Design und Mitteilungen bleiben nur auf dem Handy.
 - **Käufe.** Datum des Premium-Kaufs, Datum und Betrag einer Unterstützung der App. Die Zahlung wickelt Google Play ab, deine Kartennummer sehen wir nicht. Wir erhalten eine Kaufbestätigung mit der Bestellnummer. Google kann dem Verkäufer auch andere Bestelldaten zeigen, zum Beispiel Name, E-Mail-Adresse oder Land.
 - **Nachrichten.** Wenn du uns schreibst, bleiben deine Nachricht und deine Adresse bei uns. Wenn wir eine E-Mail zur Bestätigung deiner Adresse oder für ein neues Passwort senden, merken wir uns einen Tag lang Adresse und Uhrzeit, damit nicht zu viele E-Mails verschickt werden.

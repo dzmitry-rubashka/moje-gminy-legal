@@ -19,7 +19,7 @@ Write to this address about anything to do with your data.
 ## What data we keep
 
 - **Account.** Your email address and account ID. Your password is kept in encrypted form by the sign-in service Google Firebase, and we cannot see it. If you sign in with Google, Firebase also receives your name and a link to your photo. The app does not use them.
-- **Marked gminas.** The number of the gmina, the time it was marked and how: by hand or by GPS.
+- **Marked gminas.** The number of the gmina, the time it was marked and how: by hand or by GPS. If you change the date of the trip or write a note, we keep them too.
 - **Settings.** The colour you chose for the app. Language, theme and notifications stay only on your phone.
 - **Purchases.** The date you bought Premium, and the date and amount of any support for the app. Google Play handles the payment, and we do not see your card number. We receive a confirmation of the purchase with an order number. Google may show the seller other order details too, such as your name, email or country.
 - **Messages.** If you write to us, we keep your message and address. When we send an email to confirm your address or set a new password, we remember the address and the time for one day, so that not too many emails are sent.

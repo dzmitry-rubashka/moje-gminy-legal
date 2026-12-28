@@ -19,7 +19,7 @@ Se vším, co se týká údajů, pište na tuto adresu.
 ## Jaké údaje ukládáme
 
 - **Účet.** E-mailová adresa a ID účtu. Heslo ukládá v zašifrované podobě přihlašovací služba Google Firebase, my ho nevidíme. Pokud se přihlašujete přes Google, Firebase dostane i vaše jméno a odkaz na fotku. Aplikace je nepoužívá.
-- **Označené gminy.** Číslo gminy, čas označení a způsob: ručně, nebo podle GPS.
+- **Označené gminy.** Číslo gminy, čas označení a způsob: ručně, nebo podle GPS. Pokud změníte datum výletu nebo napíšete poznámku, uchováváme i tyto údaje.
 - **Nastavení.** Zvolená barva aplikace. Jazyk, motiv a oznámení zůstávají jen v telefonu.
 - **Nákupy.** Datum nákupu Premium, datum a částka podpory aplikace. Platbu zajišťuje Google Play, číslo karty nevidíme. K nám přijde potvrzení nákupu s číslem objednávky. Google může prodejci ukázat i další údaje objednávky, například jméno, e-mail nebo zemi.
 - **Zprávy.** Když nám napíšete, zůstane u nás vaše zpráva a adresa. Když posíláme e-mail pro potvrzení adresy nebo nové heslo, jeden den si pamatujeme adresu a čas, aby e-mailů nebylo příliš mnoho.

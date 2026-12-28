@@ -19,7 +19,7 @@ W każdej sprawie dotyczącej danych pisz na ten adres.
 ## Jakie dane przechowujemy
 
 - **Konto.** Adres e-mail i identyfikator konta. Hasło przechowuje w postaci zaszyfrowanej usługa logowania Google Firebase, my go nie widzimy. Jeśli logujesz się przez Google, Firebase otrzymuje też Twoje imię i nazwisko oraz link do zdjęcia. Aplikacja ich nie używa.
-- **Zaznaczone gminy.** Numer gminy, czas zaznaczenia i sposób: ręcznie albo przez GPS.
+- **Zaznaczone gminy.** Numer gminy, czas zaznaczenia i sposób: ręcznie albo przez GPS. Jeśli zmienisz datę wycieczki albo dodasz notatkę, przechowujemy również te informacje.
 - **Ustawienia.** Wybrany kolor aplikacji. Język, motyw i powiadomienia zostają tylko w telefonie.
 - **Zakupy.** Data zakupu Premium, data i kwota wsparcia aplikacji. Płatność obsługuje Google Play, numeru karty nie widzimy. Do nas trafia potwierdzenie zakupu z numerem zamówienia. Google może pokazać sprzedawcy także inne dane zamówienia, na przykład imię i nazwisko, e-mail lub kraj.
 - **Wiadomości.** Jeśli do nas napiszesz, zostaje u nas Twoja wiadomość i adres. Gdy wysyłamy wiadomość do potwierdzenia adresu lub ustawienia nowego hasła, przez jeden dzień pamiętamy adres i godzinę, żeby takich wiadomości nie było zbyt wiele.

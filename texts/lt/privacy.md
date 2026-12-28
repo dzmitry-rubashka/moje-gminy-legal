@@ -19,7 +19,7 @@ Visais klausimais dėl duomenų rašykite šiuo adresu.
 ## Kokius duomenis saugome
 
 - **Paskyra.** El. pašto adresas ir paskyros numeris. Slaptažodį užšifruotą saugo prisijungimo paslauga „Google Firebase“, mes jo nematome. Jei prisijungiate per „Google“, „Firebase“ gauna ir jūsų vardą, pavardę bei nuotraukos nuorodą. Programėlė jų nenaudoja.
-- **Pažymėti valsčiai.** Valsčiaus numeris, pažymėjimo laikas ir būdas: ranka arba pagal GPS.
+- **Pažymėti valsčiai.** Valsčiaus numeris, pažymėjimo laikas ir būdas: ranka arba pagal GPS. Jei pakeičiate kelionės datą arba parašote pastabą, saugome ir šiuos duomenis.
 - **Nustatymai.** Pasirinkta programėlės spalva. Kalba, tema ir pranešimai lieka tik telefone.
 - **Pirkiniai.** „Premium“ pirkimo data, programėlės parėmimo data ir suma. Mokėjimą apdoroja „Google Play“, kortelės numerio nematome. Mes gauname pirkimo patvirtinimą su užsakymo numeriu. „Google“ gali parodyti pardavėjui ir kitus užsakymo duomenis, pavyzdžiui, vardą, pavardę, el. paštą ar šalį.
 - **Laiškai.** Jei mums parašote, pas mus lieka jūsų laiškas ir adresas. Kai siunčiame laišką el. paštui patvirtinti ar naujam slaptažodžiui, vieną dieną prisimename adresą ir laiką, kad laiškų nebūtų per daug.
