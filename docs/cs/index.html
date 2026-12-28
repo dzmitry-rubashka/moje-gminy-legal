@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Zásady ochrany osobních údajů – Moje Gminy</title>
+<meta name="description" content="Zásady ochrany osobních údajů">
+
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161213);--ink:light-dark(#1f1a1b,#eee7e8);--soft:light-dark(#f6f1f2,#221b1d);--main:light-dark(#6b2235,#e0a3b1);--line:light-dark(#e6dcde,#3a2f32);--mark:light-dark(#ffe89a,#5c4a00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,Roboto,sans-serif;overflow-wrap:anywhere}
+header{background:#6b2235;color:#fff}
+header div,main{max-width:760px;margin:auto;padding-inline:20px}
+header div{padding-block:20px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+header b{margin-right:auto;font-size:19px}
+@media(max-width:480px){header b{flex-basis:100%}}
+header a{color:#fff;padding-block:8px;text-underline-offset:5px;text-decoration-color:#fff6}
+header a[aria-current]{text-decoration-thickness:3px;text-decoration-color:#fff}
+main{padding-block:28px 72px}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.1;margin:0 0 16px}
+h2{font-size:23px;line-height:1.25;margin:44px 0 10px;scroll-margin-top:20px}
+p{margin:0 0 14px}ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:8px}li::marker{color:var(--main)}
+a{color:var(--main)}mark{background:var(--mark);color:inherit;padding:1px 5px;border-radius:4px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:56px;padding-top:20px;border-top:1px solid var(--line)}
+nav a{padding-block:8px}nav a[aria-current]{color:inherit;text-decoration:none}
+.choice{list-style:none;padding:0}
+.choice li{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 16px;margin:0;padding-block:14px;border-bottom:1px solid var(--line)}
+@media(max-width:620px){.choice li{grid-template-columns:3fr 2fr}.choice b{grid-column:1/-1}}
+.draft{background:var(--soft);padding:12px 16px;border-radius:12px;margin-bottom:28px;font-size:15px}
+</style>
+</head>
+<body>
+<header><div><b>Moje Gminy</b><a href="index.html" aria-current="page">Ochrana údajů</a><a href="terms.html">Podmínky</a></div></header>
+<main>
+<h1>Zásady ochrany osobních údajů</h1>
+<p>Aplikace <b>Moje Gminy</b>. Platí od dne vydání aplikace na Google Play.</p>
+<h2>Stručně</h2>
+<ul><li>Ukládáme váš e-mail, označené gminy a nákupy, abyste je měli na každém svém telefonu.</li><li>Přesné souřadnice zůstávají v telefonu. K nám se dostane jen číslo gminy a čas označení.</li><li>V aplikaci nejsou reklamy a nesledujeme, jak ji používáte. Údaje neprodáváme.</li><li>Účet se všemi údaji můžete kdykoli smazat přímo v aplikaci.</li></ul>
+<h2>Kdo za údaje odpovídá</h2>
+<p>Dzmitry Rubashka, soukromá osoba, na Google Play jako Hlybinia Apps.<br>E-mail: <a href="mailto:hlybinia.support@gmail.com">hlybinia.support@gmail.com</a>.</p>
+<p>Se vším, co se týká údajů, pište na tuto adresu.</p>
+<h2>Jaké údaje ukládáme</h2>
+<ul><li><b>Účet.</b> E-mailová adresa a ID účtu. Heslo ukládá v zašifrované podobě přihlašovací služba Google Firebase, my ho nevidíme. Pokud se přihlašujete přes Google, Firebase dostane i vaše jméno a odkaz na fotku. Aplikace je nepoužívá.</li><li><b>Označené gminy.</b> Číslo gminy, čas označení a způsob: ručně, nebo podle GPS.</li><li><b>Nastavení.</b> Zvolená barva aplikace. Jazyk, motiv a oznámení zůstávají jen v telefonu.</li><li><b>Nákupy.</b> Datum nákupu Premium, datum a částka podpory aplikace. Platbu zajišťuje Google Play, číslo karty nevidíme. K nám přijde potvrzení nákupu s číslem objednávky. Google může prodejci ukázat i další údaje objednávky, například jméno, e-mail nebo zemi.</li><li><b>Zprávy.</b> Když nám napíšete, zůstane u nás vaše zpráva a adresa. Když posíláme e-mail pro potvrzení adresy nebo nové heslo, jeden den si pamatujeme adresu a čas, aby e-mailů nebylo příliš mnoho.</li><li><b>Chyby.</b> Když se něco pokazí, přijde hlášení: co se stalo, verze aplikace, model telefonu, verze Androidu, jazyk, časové pásmo, další technické údaje telefonu a ID účtu. E-mailové adresy a čísla gmin se z hlášení odstraňují.</li><li><b>Spojení.</b> Server vidí IP adresu telefonu, jinak by nemohl odpovědět. Záznam návštěv nevedeme, adresa se může dostat jen do záznamu o chybě.</li></ul>
+<h2>Poloha a GPS</h2>
+<p>Aplikace zjišťuje vaši polohu jen s povolením a jen v těchto případech:</p>
+<ul><li>klepnete na mapě na tlačítko své polohy</li><li>zapnete oznámení o nové gmině</li><li>zapnete označování gmin podle GPS</li></ul>
+<p>V posledních dvou případech aplikace zjišťuje polohu <b>i tehdy, když je zavřená nebo není na obrazovce</b>. Po celou tu dobu je v telefonu vidět trvalé oznámení. Zjišťování vypnete v nastavení aplikace, povolení odeberete v nastavení telefonu.</p>
+<p>Ve které gmině jste, určuje sám telefon. Souřadnice ani trasu aplikace nezaznamenává a neposílá nám je. Když je gmina označena podle GPS, přijde k nám jen její číslo a čas.</p>
+<p>Mapu aplikace stahuje ze serverů OpenFreeMap. Ty vidí IP adresu a to, která část mapy je otevřená.</p>
+<h2>Proč údaje potřebujeme a na jakém základě</h2>
+<p>Právní základy vycházejí z článku 6 obecného nařízení o ochraně osobních údajů (GDPR).</p>
+<ul><li><b>Smlouva s vámi:</b> účet, označené gminy, nastavení, Premium, e-maily pro přihlášení. Bez e-mailové adresy nelze účet vytvořit.</li><li><b>Váš souhlas:</b> poloha telefonu. Můžete ho kdykoli odvolat.</li><li><b>Náš oprávněný zájem:</b> opravovat chyby, chránit server a poštu před zneužitím, odpovídat na zprávy, bránit se nárokům.</li><li><b>Zákonné povinnosti:</b> daně a reklamace kupujících.</li></ul>
+<h2>Kdo další údaje dostává</h2>
+<ul><li><b>Google Firebase:</b> přihlášení a e-maily pro přihlášení. Údaje se zpracovávají v USA.</li><li><b>Amazon Web Services:</b> náš server a databáze. Stockholm, Švédsko.</li><li><b>Sentry:</b> hlášení o chybách. Ukládají se ve Frankfurtu v Německu, samotná firma je americká.</li><li><b>OpenFreeMap:</b> mapa. Firma Hyperknot Software Kft. z Maďarska, servery v Německu a Finsku, doručování přes Cloudflare. <a href="https://openfreemap.org/privacy/">Její zásady</a>.</li><li><b>Google Play:</b> instalace a nákupy. <a href="https://policies.google.com/privacy">Zásady Googlu</a>.</li><li><b>Gmail:</b> zprávy, které nám píšete.</li></ul>
+<p>Google a Sentry mohou zpracovávat údaje v USA. Obě firmy se účastní dohody o ochraně údajů mezi EU a USA (EU-U.S. Data Privacy Framework).</p>
+<p>Státním orgánům předáváme údaje, jen když to vyžaduje zákon.</p>
+<h2>Jak dlouho údaje uchováváme</h2>
+<ul><li><b>Účet, označené gminy, nastavení, nákupy:</b> dokud účet nesmažete. Z naší databáze zmizí hned, ze záloh Firebase do 180 dnů.</li><li><b>Časy odeslání e-mailů pro přihlášení:</b> asi jeden den.</li><li><b>IP adresy přihlášení ve Firebase:</b> několik týdnů.</li><li><b>Hlášení o chybách:</b> do 90 dnů.</li><li><b>Zprávy pro nás:</b> do jednoho roku od poslední odpovědi.</li><li><b>Údaje o prodeji potřebné pro daně:</b> tak dlouho, jak vyžaduje zákon. Své údaje o objednávkách uchovává Google Play podle vlastních pravidel.</li></ul>
+<p>V telefonu je kopie označených gmin a nastavení. Kopie gmin zmizí, když se odhlásíte, vše ostatní zmizí spolu s aplikací. Pokud je v telefonu zapnuté zálohování Google, kopie může být i ve vašem účtu Google.</p>
+<h2 id="delete-account">Jak smazat účet</h2>
+<p><b>V aplikaci Moje Gminy:</b> Nastavení → Smazat účet. Účet, označené gminy, Premium a historie podpory se smažou hned a navždy.</p>
+<p><b>Bez aplikace:</b> napište z e-mailu svého účtu na <a href="mailto:hlybinia.support@gmail.com">hlybinia.support@gmail.com</a> s předmětem „Smazat účet“. Můžeme vás požádat o potvrzení, že jste to vy. Účet smažeme do 30 dnů a dáme vám vědět.</p>
+<p><b>Jen označené gminy:</b> Nastavení → Smazat všechna data. Účet a Premium zůstanou.</p>
+<h2>Vaše práva</h2>
+<p>Můžete nás požádat, abychom:</p>
+<ul><li>ukázali, jaké vaše údaje máme, a poslali je jako soubor</li><li>je opravili nebo smazali</li><li>omezili jejich používání</li><li>je nepoužívali tam, kde je základem náš oprávněný zájem</li></ul>
+<p>Napište na <a href="mailto:hlybinia.support@gmail.com">hlybinia.support@gmail.com</a>, odpovíme do jednoho měsíce. Pokud si myslíte, že porušujeme pravidla, můžete si stěžovat u polského úřadu pro ochranu osobních údajů <a href="https://uodo.gov.pl">UODO</a> nebo u obdobného úřadu ve své zemi.</p>
+<p>Automaticky o vás nic nerozhodujeme a váš profil nevytváříme.</p>
+<h2>Bezpečnost</h2>
+<p>Údaje se přenášejí jen přes zabezpečené spojení (HTTPS). Databáze je z internetu nedostupná, přístup k serveru má jen vývojář, a to jen s klíčem.</p>
+<h2>Děti</h2>
+<p>Účet lze vytvořit od 16 let, mladší potřebují souhlas rodičů. Pokud si dítě vytvořilo účet bez souhlasu, napište nám a my tento účet smažeme.</p>
+<h2>Když se zásady změní</h2>
+<p>Nový text se objeví na této stránce s novým datem. O důležitých změnách dáme vědět předem v aplikaci nebo e-mailem.</p>
+<nav><a href="../pl/index.html">Polski</a><a href="../en/index.html">English</a><a href="../de/index.html">Deutsch</a><a href="../uk/index.html">Українська</a><a href="../be/index.html">Беларуская</a><a href="../cs/index.html" aria-current="page">Čeština</a><a href="../sk/index.html">Slovenčina</a><a href="../lt/index.html">Lietuvių</a><a href="../ru/index.html">Русский</a></nav>
+</main>
+</body>
+</html>
