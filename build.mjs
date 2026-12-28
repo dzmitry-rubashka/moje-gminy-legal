@@ -134,6 +134,7 @@ const document = (language, title, about, links, content) => `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
+<meta name="google" content="notranslate">
 <title>${title}</title>
 <meta name="description" content="${about}">
 ${DRAFT ? '<meta name="claude:search" content="Privacy policy and terms of use of the Moje Gminy app in nine languages.">' : ''}
