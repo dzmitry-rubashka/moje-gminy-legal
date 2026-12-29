@@ -6,7 +6,7 @@ App **Moje Gminy**. Gültig ab {date}.
 
 - Wir speichern deine E-Mail-Adresse, deine markierten Gemeinden und deine Käufe, damit du sie auf jedem deiner Handys hast.
 - Genaue Koordinaten bleiben auf dem Handy. Wir erhalten nur die Nummer der Gemeinde und die Zeit der Markierung.
-- Die App zeigt keine Werbung, und wir verfolgen nicht, wie du sie nutzt. Daten verkaufen wir nicht.
+- Die App zeigt keine Werbung. Der Server führt ein technisches Protokoll der Anfragen, damit sich Fehler finden lassen. Daten verkaufen wir nicht.
 - Du kannst dein Konto mit allen Daten jederzeit direkt in der App löschen.
 
 ## Wer für die Daten verantwortlich ist
@@ -18,13 +18,14 @@ Schreib bei allen Fragen zu deinen Daten an diese Adresse.
 
 ## Welche Daten wir speichern
 
-- **Konto.** E-Mail-Adresse und Konto-ID. Das Passwort speichert der Anmeldedienst Google Firebase verschlüsselt, wir sehen es nicht. Wenn du dich mit Google anmeldest, erhält Firebase auch deinen Namen und einen Link zu deinem Foto. Die App verwendet beides nicht.
+- **Konto.** E-Mail-Adresse, Konto-ID und Zeitpunkt der letzten Anmeldung. Das Passwort speichert der Anmeldedienst Google Firebase verschlüsselt, wir sehen es nicht. Wenn du dich mit Google anmeldest, erhält Firebase auch deinen Namen und einen Link zu deinem Foto. Die App verwendet beides nicht.
 - **Markierte Gemeinden.** Nummer der Gemeinde, Zeit der Markierung und Art: von Hand oder per GPS. Wenn du das Datum der Reise änderst oder eine Notiz schreibst, speichern wir auch das.
 - **Einstellungen.** Die gewählte Farbe der App. Sprache, Design und Mitteilungen bleiben nur auf dem Handy.
 - **Käufe.** Datum des Premium-Kaufs, Datum und Betrag einer Unterstützung der App. Die Zahlung wickelt Google Play ab, deine Kartennummer sehen wir nicht. Wir erhalten eine Kaufbestätigung mit der Bestellnummer. Google kann dem Verkäufer auch andere Bestelldaten zeigen, zum Beispiel Name, E-Mail-Adresse oder Land.
 - **Nachrichten.** Wenn du uns schreibst, bleiben deine Nachricht und deine Adresse bei uns. Wenn wir eine E-Mail zur Bestätigung deiner Adresse oder für ein neues Passwort senden, merken wir uns einen Tag lang Adresse und Uhrzeit, damit nicht zu viele E-Mails verschickt werden.
 - **Fehler.** Wenn etwas nicht funktioniert, erhalten wir einen Bericht: was passiert ist, App-Version, Handymodell, Android-Version, Sprache, Zeitzone, andere technische Daten des Handys und die Konto-ID. E-Mail-Adressen und Gemeindenummern werden aus den Berichten entfernt.
-- **Verbindung.** Der Server sieht die IP-Adresse deines Handys, sonst könnte er nicht antworten. Wir führen kein Zugriffsprotokoll, die Adresse kann nur in einem Fehlereintrag landen.
+- **Verbindung.** Der Server sieht die IP-Adresse deines Handys, sonst könnte er nicht antworten. Wir speichern sie nicht, sie kann nur in einem Fehlereintrag landen.
+- **Serverprotokoll.** Welche Anfrage die App geschickt hat, wann, wie lange sie dauerte und wie sie endete. Außerdem Anmeldung, Erstellen und Löschen des Kontos, Käufe, Unterstützung und der Versand von E-Mails. Daneben steht die Konto-ID. E-Mail-Adressen, Gemeindenummern, Notizen und IP-Adressen stehen nicht im Protokoll.
 
 ## Standort und GPS
 
@@ -46,14 +47,14 @@ Die Grundlagen stehen in Artikel 6 der Datenschutz-Grundverordnung (DSGVO).
 
 - **Vertrag mit dir:** Konto, markierte Gemeinden, Einstellungen, Premium, E-Mails für die Anmeldung. Ohne E-Mail-Adresse lässt sich kein Konto erstellen.
 - **Deine Einwilligung:** Standort des Handys. Du kannst sie jederzeit widerrufen.
-- **Unser berechtigtes Interesse:** Fehler beheben, Server und E-Mail vor Missbrauch schützen, Nachrichten beantworten, Ansprüche abwehren.
+- **Unser berechtigtes Interesse:** Fehler finden und beheben, auch mit dem Serverprotokoll, Server und E-Mail vor Missbrauch schützen, Nachrichten beantworten, Ansprüche abwehren.
 - **Gesetzliche Pflichten:** Steuern und Beschwerden von Käufern.
 
 ## Wer die Daten noch erhält
 
 - **Google Firebase:** Anmeldung und E-Mails für die Anmeldung. Die Daten werden in den USA verarbeitet.
 - **Amazon Web Services:** unser Server und die Datenbank. Stockholm, Schweden.
-- **Sentry:** Fehlerberichte. Sie liegen in Frankfurt, Deutschland, die Firma selbst ist amerikanisch.
+- **Sentry:** Fehlerberichte und das Serverprotokoll. Sie liegen in Frankfurt, Deutschland, die Firma selbst ist amerikanisch.
 - **OpenFreeMap:** Karte. Die Firma Hyperknot Software Kft. aus Ungarn, Server in Deutschland und Finnland, Auslieferung über Cloudflare. [Ihre Datenschutzerklärung](https://openfreemap.org/privacy/).
 - **Google Play:** Installation und Käufe. [Datenschutzerklärung von Google](https://policies.google.com/privacy).
 - **Gmail:** Nachrichten, die du uns schreibst.
@@ -68,6 +69,7 @@ An Behörden geben wir Daten nur weiter, wenn das Gesetz es verlangt.
 - **Zeiten der E-Mails für die Anmeldung:** etwa einen Tag.
 - **IP-Adressen der Anmeldungen bei Firebase:** einige Wochen.
 - **Fehlerberichte:** bis zu 90 Tage.
+- **Serverprotokoll:** bis zu 30 Tage, auch nach dem Löschen des Kontos.
 - **Nachrichten an uns:** bis zu einem Jahr nach der letzten Antwort.
 - **Verkaufsdaten für die Steuer:** so lange, wie das Gesetz es verlangt. Seine eigenen Bestelldaten speichert Google Play nach eigenen Regeln.
 

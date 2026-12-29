@@ -6,7 +6,7 @@ The **Moje Gminy** app. In force from {date}.
 
 - We keep your email, your marked gminas and your purchases, so that you have them on any of your phones.
 - Exact coordinates stay on your phone. We only receive the number of the gmina and the time it was marked.
-- The app has no ads, and we do not track how you use it. We do not sell data.
+- The app has no ads. The server keeps a technical log of requests, so that errors can be found. We do not sell data.
 - You can delete your account with all its data at any time, right in the app.
 
 ## Who is responsible for the data
@@ -18,13 +18,14 @@ Write to this address about anything to do with your data.
 
 ## What data we keep
 
-- **Account.** Your email address and account ID. Your password is kept in encrypted form by the sign-in service Google Firebase, and we cannot see it. If you sign in with Google, Firebase also receives your name and a link to your photo. The app does not use them.
+- **Account.** Your email address, account ID and the time of your last sign-in. Your password is kept in encrypted form by the sign-in service Google Firebase, and we cannot see it. If you sign in with Google, Firebase also receives your name and a link to your photo. The app does not use them.
 - **Marked gminas.** The number of the gmina, the time it was marked and how: by hand or by GPS. If you change the date of the trip or write a note, we keep them too.
 - **Settings.** The colour you chose for the app. Language, theme and notifications stay only on your phone.
 - **Purchases.** The date you bought Premium, and the date and amount of any support for the app. Google Play handles the payment, and we do not see your card number. We receive a confirmation of the purchase with an order number. Google may show the seller other order details too, such as your name, email or country.
 - **Messages.** If you write to us, we keep your message and address. When we send an email to confirm your address or set a new password, we remember the address and the time for one day, so that not too many emails are sent.
 - **Errors.** If something breaks, we receive a report: what happened, app version, phone model, Android version, language, time zone, other technical details of the phone and your account ID. Email addresses and gmina numbers are removed from the reports.
-- **Connection.** The server sees the IP address of your phone, otherwise it could not answer. We keep no log of visits. The address can only end up in a record of an error.
+- **Connection.** The server sees the IP address of your phone, otherwise it could not answer. We do not write it down. The address can only end up in a record of an error.
+- **Server log.** Which request the app sent, when, how long it took and how it ended. Also sign-ins, creating and deleting the account, purchases, support and sending of emails. Your account ID is next to it. There are no email addresses, gmina numbers, notes or IP addresses in the log.
 
 ## Location and GPS
 
@@ -46,14 +47,14 @@ The legal bases are set out in Article 6 of the General Data Protection Regulati
 
 - **Our contract with you:** account, marked gminas, settings, Premium, sign-in emails. An account cannot be created without an email address.
 - **Your consent:** the location of your phone. You can withdraw it at any time.
-- **Our legitimate interest:** fixing errors, protecting the server and email from abuse, answering messages, defending against claims.
+- **Our legitimate interest:** finding and fixing errors, also with the server log, protecting the server and email from abuse, answering messages, defending against claims.
 - **Legal obligations:** taxes and complaints from buyers.
 
 ## Who else receives the data
 
 - **Google Firebase:** sign-in and sign-in emails. The data is processed in the USA.
 - **Amazon Web Services:** our server and database. Stockholm, Sweden.
-- **Sentry:** error reports. They are kept in Frankfurt, Germany, and the company itself is American.
+- **Sentry:** error reports and the server log. They are kept in Frankfurt, Germany, and the company itself is American.
 - **OpenFreeMap:** the map. The company is Hyperknot Software Kft., Hungary, with servers in Germany and Finland and delivery through Cloudflare. [Its policy](https://openfreemap.org/privacy/).
 - **Google Play:** installation and purchases. [Google's policy](https://policies.google.com/privacy).
 - **Gmail:** the messages you write to us.
@@ -68,6 +69,7 @@ We give data to public authorities only if the law requires it.
 - **Times of sign-in emails:** about a day.
 - **IP addresses of sign-ins in Firebase:** a few weeks.
 - **Error reports:** up to 90 days.
+- **Server log:** up to 30 days, also after the account is deleted.
 - **Messages to us:** up to a year after the last answer.
 - **Sales data needed for taxes:** as long as the law requires. Google Play keeps its own order data under its own rules.
 

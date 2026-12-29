@@ -6,7 +6,7 @@ Aplikácia **Moje Gminy**. Platí od {date}.
 
 - Ukladáme váš e-mail, označené gminy a nákupy, aby ste ich mali na každom svojom telefóne.
 - Presné súradnice zostávajú v telefóne. K nám sa dostane len číslo gminy a čas označenia.
-- V aplikácii nie sú reklamy a nesledujeme, ako ju používate. Údaje nepredávame.
+- V aplikácii nie sú reklamy. Server vedie technický záznam požiadaviek, aby sa dali nájsť chyby. Údaje nepredávame.
 - Účet so všetkými údajmi môžete kedykoľvek vymazať priamo v aplikácii.
 
 ## Kto za údaje zodpovedá
@@ -18,13 +18,14 @@ So všetkým, čo sa týka údajov, píšte na túto adresu.
 
 ## Aké údaje ukladáme
 
-- **Účet.** E-mailová adresa a ID účtu. Heslo ukladá v zašifrovanej podobe prihlasovacia služba Google Firebase, my ho nevidíme. Ak sa prihlasujete cez Google, Firebase dostane aj vaše meno a odkaz na fotku. Aplikácia ich nepoužíva.
+- **Účet.** E-mailová adresa, ID účtu a čas posledného prihlásenia. Heslo ukladá v zašifrovanej podobe prihlasovacia služba Google Firebase, my ho nevidíme. Ak sa prihlasujete cez Google, Firebase dostane aj vaše meno a odkaz na fotku. Aplikácia ich nepoužíva.
 - **Označené gminy.** Číslo gminy, čas označenia a spôsob: ručne alebo podľa GPS. Ak zmeníte dátum výletu alebo napíšete poznámku, uchovávame aj tieto údaje.
 - **Nastavenia.** Zvolená farba aplikácie. Jazyk, motív a upozornenia zostávajú len v telefóne.
 - **Nákupy.** Dátum nákupu Premium, dátum a suma podpory aplikácie. Platbu zabezpečuje Google Play, číslo karty nevidíme. K nám príde potvrdenie nákupu s číslom objednávky. Google môže predajcovi ukázať aj ďalšie údaje objednávky, napríklad meno, e-mail alebo krajinu.
 - **Správy.** Keď nám napíšete, zostane u nás vaša správa a adresa. Keď posielame e-mail na potvrdenie adresy alebo nové heslo, jeden deň si pamätáme adresu a čas, aby e-mailov nebolo priveľa.
 - **Chyby.** Keď sa niečo pokazí, príde hlásenie: čo sa stalo, verzia aplikácie, model telefónu, verzia Androidu, jazyk, časové pásmo, ďalšie technické údaje telefónu a ID účtu. E-mailové adresy a čísla gmín sa z hlásení odstraňujú.
-- **Spojenie.** Server vidí IP adresu telefónu, inak by nemohol odpovedať. Záznam návštev nevedieme, adresa sa môže dostať len do záznamu o chybe.
+- **Spojenie.** Server vidí IP adresu telefónu, inak by nemohol odpovedať. Neukladáme ju, adresa sa môže dostať len do záznamu o chybe.
+- **Záznam servera.** Akú požiadavku aplikácia poslala, kedy, ako dlho trvala a ako sa skončila. Tiež prihlásenie, vytvorenie a vymazanie účtu, nákupy, podpora a odosielanie e-mailov. Vedľa je ID účtu. E-mailové adresy, čísla gmín, poznámky ani IP adresy v zázname nie sú.
 
 ## Poloha a GPS
 
@@ -46,14 +47,14 @@ Právne základy vychádzajú z článku 6 všeobecného nariadenia o ochrane ú
 
 - **Zmluva s vami:** účet, označené gminy, nastavenia, Premium, e-maily na prihlásenie. Bez e-mailovej adresy sa účet nedá vytvoriť.
 - **Váš súhlas:** poloha telefónu. Môžete ho kedykoľvek odvolať.
-- **Náš oprávnený záujem:** opravovať chyby, chrániť server a poštu pred zneužitím, odpovedať na správy, brániť sa nárokom.
+- **Náš oprávnený záujem:** hľadať a opravovať chyby, aj pomocou záznamu servera, chrániť server a poštu pred zneužitím, odpovedať na správy, brániť sa nárokom.
 - **Zákonné povinnosti:** dane a reklamácie kupujúcich.
 
 ## Kto ďalší údaje dostáva
 
 - **Google Firebase:** prihlásenie a e-maily na prihlásenie. Údaje sa spracúvajú v USA.
 - **Amazon Web Services:** náš server a databáza. Štokholm, Švédsko.
-- **Sentry:** hlásenia o chybách. Ukladajú sa vo Frankfurte v Nemecku, samotná firma je americká.
+- **Sentry:** hlásenia o chybách a záznam servera. Ukladajú sa vo Frankfurte v Nemecku, samotná firma je americká.
 - **OpenFreeMap:** mapa. Firma Hyperknot Software Kft. z Maďarska, servery v Nemecku a Fínsku, doručovanie cez Cloudflare. [Jej zásady](https://openfreemap.org/privacy/).
 - **Google Play:** inštalácia a nákupy. [Zásady Googlu](https://policies.google.com/privacy).
 - **Gmail:** správy, ktoré nám píšete.
@@ -68,6 +69,7 @@ Google a Sentry môžu spracúvať údaje v USA. Obe firmy sa zúčastňujú na 
 - **Časy odoslania e-mailov na prihlásenie:** asi jeden deň.
 - **IP adresy prihlásení vo Firebase:** niekoľko týždňov.
 - **Hlásenia o chybách:** do 90 dní.
+- **Záznam servera:** do 30 dní, aj po vymazaní účtu.
 - **Správy pre nás:** do jedného roka od poslednej odpovede.
 - **Údaje o predaji potrebné na dane:** tak dlho, ako vyžaduje zákon. Svoje údaje o objednávkach uchováva Google Play podľa vlastných pravidiel.
 

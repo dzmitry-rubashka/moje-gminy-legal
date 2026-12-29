@@ -6,7 +6,7 @@ Aplikacja **Moje Gminy**. Obowiązuje od {date}.
 
 - Przechowujemy Twój adres e-mail, zaznaczone gminy i zakupy, żeby były dostępne na każdym Twoim telefonie.
 - Dokładne współrzędne zostają w telefonie. Do nas trafia tylko numer gminy i czas zaznaczenia.
-- W aplikacji nie ma reklam i nie śledzimy, jak z niej korzystasz. Danych nie sprzedajemy.
+- W aplikacji nie ma reklam. Serwer prowadzi techniczny dziennik zapytań, żeby można było znajdować błędy. Danych nie sprzedajemy.
 - Konto ze wszystkimi danymi możesz usunąć w każdej chwili bezpośrednio w aplikacji.
 
 ## Kto odpowiada za dane
@@ -18,13 +18,14 @@ W każdej sprawie dotyczącej danych pisz na ten adres.
 
 ## Jakie dane przechowujemy
 
-- **Konto.** Adres e-mail i identyfikator konta. Hasło przechowuje w postaci zaszyfrowanej usługa logowania Google Firebase, my go nie widzimy. Jeśli logujesz się przez Google, Firebase otrzymuje też Twoje imię i nazwisko oraz link do zdjęcia. Aplikacja ich nie używa.
+- **Konto.** Adres e-mail, identyfikator konta i czas ostatniego logowania. Hasło przechowuje w postaci zaszyfrowanej usługa logowania Google Firebase, my go nie widzimy. Jeśli logujesz się przez Google, Firebase otrzymuje też Twoje imię i nazwisko oraz link do zdjęcia. Aplikacja ich nie używa.
 - **Zaznaczone gminy.** Numer gminy, czas zaznaczenia i sposób: ręcznie albo przez GPS. Jeśli zmienisz datę wycieczki albo dodasz notatkę, przechowujemy również te informacje.
 - **Ustawienia.** Wybrany kolor aplikacji. Język, motyw i powiadomienia zostają tylko w telefonie.
 - **Zakupy.** Data zakupu Premium, data i kwota wsparcia aplikacji. Płatność obsługuje Google Play, numeru karty nie widzimy. Do nas trafia potwierdzenie zakupu z numerem zamówienia. Google może pokazać sprzedawcy także inne dane zamówienia, na przykład imię i nazwisko, e-mail lub kraj.
 - **Wiadomości.** Jeśli do nas napiszesz, zostaje u nas Twoja wiadomość i adres. Gdy wysyłamy wiadomość do potwierdzenia adresu lub ustawienia nowego hasła, przez jeden dzień pamiętamy adres i godzinę, żeby takich wiadomości nie było zbyt wiele.
 - **Błędy.** Gdy coś przestanie działać, otrzymujemy raport: co się stało, wersja aplikacji, model telefonu, wersja Androida, język, strefa czasowa, inne dane techniczne telefonu i identyfikator konta. Adresy e-mail i numery gmin są z raportów usuwane.
-- **Połączenie.** Serwer widzi adres IP telefonu, inaczej nie mógłby odpowiedzieć. Nie prowadzimy dziennika odwiedzin, adres może trafić tylko do zapisu o błędzie.
+- **Połączenie.** Serwer widzi adres IP telefonu, inaczej nie mógłby odpowiedzieć. Nie zapisujemy go, adres może trafić tylko do zapisu o błędzie.
+- **Dziennik serwera.** Jakie zapytanie wysłała aplikacja, kiedy, ile trwało i czym się skończyło. Także logowanie, utworzenie i usunięcie konta, zakupy, wsparcie i wysyłanie wiadomości. Obok jest identyfikator konta. Adresów e-mail, numerów gmin, notatek i adresów IP w dzienniku nie ma.
 
 ## Lokalizacja i GPS
 
@@ -46,14 +47,14 @@ Podstawy prawne wynikają z art. 6 ogólnego rozporządzenia o ochronie danych (
 
 - **Umowa z Tobą:** konto, zaznaczone gminy, ustawienia, Premium, wiadomości potrzebne do logowania. Bez adresu e-mail nie da się założyć konta.
 - **Twoja zgoda:** lokalizacja telefonu. Zgodę możesz cofnąć w każdej chwili.
-- **Nasz prawnie uzasadniony interes:** naprawianie błędów, ochrona serwera i poczty przed nadużyciami, odpowiadanie na wiadomości, obrona przed roszczeniami.
+- **Nasz prawnie uzasadniony interes:** znajdowanie i naprawianie błędów, także za pomocą dziennika serwera, ochrona serwera i poczty przed nadużyciami, odpowiadanie na wiadomości, obrona przed roszczeniami.
 - **Obowiązki prawne:** podatki i reklamacje kupujących.
 
 ## Kto jeszcze otrzymuje dane
 
 - **Google Firebase:** logowanie i wiadomości potrzebne do logowania. Dane są przetwarzane w USA.
 - **Amazon Web Services:** nasz serwer i baza danych. Sztokholm, Szwecja.
-- **Sentry:** raporty o błędach. Są przechowywane we Frankfurcie w Niemczech, sama firma jest amerykańska.
+- **Sentry:** raporty o błędach i dziennik serwera. Są przechowywane we Frankfurcie w Niemczech, sama firma jest amerykańska.
 - **OpenFreeMap:** mapa. Firma Hyperknot Software Kft. z Węgier, serwery w Niemczech i Finlandii, dostarczanie przez Cloudflare. [Jej polityka](https://openfreemap.org/privacy/).
 - **Google Play:** instalacja i zakupy. [Polityka Google](https://policies.google.com/privacy).
 - **Gmail:** wiadomości, które do nas piszesz.
@@ -68,6 +69,7 @@ Organom państwowym przekazujemy dane tylko wtedy, gdy wymaga tego prawo.
 - **Godziny wysłania wiadomości potrzebnych do logowania:** około doby.
 - **Adresy IP logowań w Firebase:** kilka tygodni.
 - **Raporty o błędach:** do 90 dni.
+- **Dziennik serwera:** do 30 dni, także po usunięciu konta.
 - **Wiadomości do nas:** do roku od ostatniej odpowiedzi.
 - **Dane o sprzedaży potrzebne do podatków:** tak długo, jak wymaga tego prawo. Swoje dane o zamówieniach Google Play przechowuje według własnych zasad.
 
