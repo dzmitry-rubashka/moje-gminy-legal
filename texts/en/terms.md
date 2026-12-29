@@ -13,7 +13,7 @@ Email: hlybinia.support@gmail.com.
 Moje Gminy shows a map of Poland on which you mark the gminas you have visited.
 
 - **Without Premium:** the map, marking by hand, loading a list from a file, the overall percentage, notifications.
-- **With Premium:** detailed statistics by voivodeship and powiat, and marking gminas by GPS.
+- **With Premium:** detailed statistics by voivodeship and powiat, years on the map, and marking gminas by GPS.
 
 ## What you need
 

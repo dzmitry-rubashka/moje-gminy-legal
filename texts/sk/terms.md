@@ -13,7 +13,7 @@ E-mail: hlybinia.support@gmail.com.
 Moje Gminy ukazuje mapu Poľska, na ktorej označujete navštívené gminy.
 
 - **Bez Premium:** mapa, ručné označovanie, načítanie zoznamu zo súboru, celkové percento, upozornenia.
-- **S Premium:** podrobná štatistika podľa vojvodstiev a okresov a označovanie gmín podľa GPS.
+- **S Premium:** podrobná štatistika podľa vojvodstiev a okresov, roky na mape a označovanie gmín podľa GPS.
 
 ## Čo je potrebné
 

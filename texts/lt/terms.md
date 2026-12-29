@@ -13,7 +13,7 @@ El. paštas: hlybinia.support@gmail.com.
 Moje Gminy rodo Lenkijos žemėlapį, kuriame pažymite aplankytus valsčius.
 
 - **Be „Premium“:** žemėlapis, žymėjimas ranka, sąrašo įkėlimas iš failo, bendras procentas, pranešimai.
-- **Su „Premium“:** išsami vaivadijų ir apskričių statistika ir valsčių žymėjimas pagal GPS.
+- **Su „Premium“:** išsami vaivadijų ir apskričių statistika, metai žemėlapyje ir valsčių žymėjimas pagal GPS.
 
 ## Ko reikia
 

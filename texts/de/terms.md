@@ -13,7 +13,7 @@ E-Mail: hlybinia.support@gmail.com.
 Moje Gminy zeigt eine Karte von Polen, auf der du besuchte Gemeinden markierst.
 
 - **Ohne Premium:** Karte, Markieren von Hand, Laden einer Liste aus einer Datei, Gesamtfortschritt in Prozent, Mitteilungen.
-- **Mit Premium:** ausführliche Statistik nach Woiwodschaften und Powiaten sowie Markieren per GPS.
+- **Mit Premium:** ausführliche Statistik nach Woiwodschaften und Powiaten, Jahre auf der Karte sowie Markieren per GPS.
 
 ## Was du brauchst
 

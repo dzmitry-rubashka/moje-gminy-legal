@@ -13,7 +13,7 @@ E-mail: hlybinia.support@gmail.com.
 Moje Gminy pokazuje mapę Polski, na której zaznaczasz odwiedzone gminy.
 
 - **Bez Premium:** mapa, ręczne zaznaczanie, wczytywanie listy z pliku, ogólny procent, powiadomienia.
-- **Z Premium:** szczegółowe statystyki województw i powiatów oraz zaliczanie gmin przez GPS.
+- **Z Premium:** szczegółowe statystyki województw i powiatów, lata na mapie oraz zaliczanie gmin przez GPS.
 
 ## Co jest potrzebne
 
